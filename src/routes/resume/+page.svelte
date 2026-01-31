@@ -17,7 +17,7 @@
 				{/each}
 			</div>
 		{:else}
-			<Chip>Ooops! no CV at the moment.</Chip>
+			<Chip>No resumes available at the moment.</Chip>
 		{/if}
 	</div>
 </CommonPage>

@@ -48,7 +48,7 @@
 						<UIcon icon="i-carbon-condition-point" classes="" />
 					</div>
 					<div class="flex-1 col items-stretch">
-						<ExperienceCard experience={job} />
+						<ExperienceCard experience={job} lazyLoad={true} />
 					</div>
 				</div>
 			{/each}
