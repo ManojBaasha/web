@@ -10,7 +10,7 @@
 
 	export let href: string | undefined = undefined;
 
-	$: logoUrl = typeof logo === 'string' ? logo : getAssetURL(logo);
+	$: logoUrl = typeof logo === 'string' ? logo : getAssetURL(logo, $theme);
 </script>
 
 <svelte:element

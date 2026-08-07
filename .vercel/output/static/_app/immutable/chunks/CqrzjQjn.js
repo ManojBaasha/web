@@ -51,7 +51,7 @@ function _t(c) {
 		},
 		l(s) {
 			t = k(s, 'DIV', { class: !0, 'data-direction': !0, style: !0 });
-			const n = S(t);
+			var n = S(t);
 			((e = k(n, 'IMG', { src: !0, alt: !0, class: !0 })), n.forEach(j), this.h());
 		},
 		h() {
@@ -212,7 +212,7 @@ function Mt(c) {
 		},
 		l(r) {
 			t = k(r, 'DIV', { class: !0 });
-			const l = S(t);
+			var l = S(t);
 			((e = k(l, 'DIV', { class: !0 })),
 				S(e).forEach(j),
 				(d = z(l)),

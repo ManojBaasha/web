@@ -18,13 +18,13 @@ function set_read_implementation(fn) {
 }
 function set_manifest(_) {}
 const Root = create_ssr_component(($$result, $$props, $$bindings, slots) => {
-	const { stores } = $$props;
-	const { page } = $$props;
-	const { constructors } = $$props;
-	const { components = [] } = $$props;
-	const { form } = $$props;
-	const { data_0 = null } = $$props;
-	const { data_1 = null } = $$props;
+	let { stores } = $$props;
+	let { page } = $$props;
+	let { constructors } = $$props;
+	let { components = [] } = $$props;
+	let { form } = $$props;
+	let { data_0 = null } = $$props;
+	let { data_1 = null } = $$props;
 	{
 		setContext('__svelte__', stores);
 	}
@@ -43,7 +43,7 @@ const Root = create_ssr_component(($$result, $$props, $$bindings, slots) => {
 		$$bindings.data_1(data_1);
 	let $$settled;
 	let $$rendered;
-	const previous_head = $$result.head;
+	let previous_head = $$result.head;
 	do {
 		$$settled = true;
 		$$result.head = previous_head;
@@ -216,7 +216,7 @@ const options = {
 			message +
 			'</h1>\n			</div>\n		</div>\n	</body>\n</html>\n'
 	},
-	version_hash: '9vsmsc'
+	version_hash: '199d4mq'
 };
 async function get_hooks() {
 	let handle;

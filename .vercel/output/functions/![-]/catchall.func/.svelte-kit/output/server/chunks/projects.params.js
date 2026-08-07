@@ -8,6 +8,54 @@ const chatasap = '/_app/immutable/assets/chatasap.DXaCsZyE.png';
 const khao =
 	'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA4QAAAJYCAYAAAA6xSjbAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAA12SURBVHgB7ddBEcJAEAXRDQawgG8MoIHCB+c4iIGwUIUJQr83p3Hwe7k+znPAn9i2AYe3LGO89mXc7pex798fjmx+bn2uY06TA+DXnAYAAABJghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABAlCAEAACIEoQAAABRghAAACBKEAIAAEQJQgAAgChBCAAAECUIAQAAogQhAABA1BtIVRYF8s7/zAAAAABJRU5ErkJggg==';
 const autonomous = '/_app/immutable/assets/workintech.BJX5cBRj.jpeg';
+const secureIrWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%20class='feather%20feather-shield'%3e%3cpath%20d='M12%2022s8-4%208-10V5l-8-3-8%203v7c0%206%208%2010%208%2010z'%3e%3c/path%3e%3cpath%20d='M12%208v4'%3e%3c/path%3e%3cpath%20d='M12%2016h.01'%3e%3c/path%3e%3c/svg%3e";
+const secureIrBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%20class='feather%20feather-shield'%3e%3cpath%20d='M12%2022s8-4%208-10V5l-8-3-8%203v7c0%206%208%2010%208%2010z'%3e%3c/path%3e%3cpath%20d='M12%208v4'%3e%3c/path%3e%3cpath%20d='M12%2016h.01'%3e%3c/path%3e%3c/svg%3e";
+const ivfEmbryoWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3ccircle%20cx='12'%20cy='12'%20r='10'%3e%3c/circle%3e%3ccircle%20cx='12'%20cy='12'%20r='4'%3e%3c/circle%3e%3cpath%20d='M12%202a10%2010%200%200%201%2010%2010'%3e%3c/path%3e%3c/svg%3e";
+const ivfEmbryoBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3ccircle%20cx='12'%20cy='12'%20r='10'%3e%3c/circle%3e%3ccircle%20cx='12'%20cy='12'%20r='4'%3e%3c/circle%3e%3cpath%20d='M12%202a10%2010%200%200%201%2010%2010'%3e%3c/path%3e%3c/svg%3e";
+const audioFollowerWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='M9%2018V5l12-2v13'%3e%3c/path%3e%3ccircle%20cx='6'%20cy='18'%20r='3'%3e%3c/circle%3e%3ccircle%20cx='18'%20cy='16'%20r='3'%3e%3c/circle%3e%3c/svg%3e";
+const audioFollowerBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='M9%2018V5l12-2v13'%3e%3c/path%3e%3ccircle%20cx='6'%20cy='18'%20r='3'%3e%3c/circle%3e%3ccircle%20cx='18'%20cy='16'%20r='3'%3e%3c/circle%3e%3c/svg%3e";
+const pathbenderWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpolygon%20points='1%206%201%2022%208%2018%2016%2022%2023%2018%2023%202%2016%206%208%202%201%206'%3e%3c/polygon%3e%3cline%20x1='8'%20y1='2'%20x2='8'%20y2='18'%3e%3c/line%3e%3cline%20x1='16'%20y1='6'%20x2='16'%20y2='22'%3e%3c/line%3e%3c/svg%3e";
+const pathbenderBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpolygon%20points='1%206%201%2022%208%2018%2016%2022%2023%2018%2023%202%2016%206%208%202%201%206'%3e%3c/polygon%3e%3cline%20x1='8'%20y1='2'%20x2='8'%20y2='18'%3e%3c/line%3e%3cline%20x1='16'%20y1='6'%20x2='16'%20y2='22'%3e%3c/line%3e%3c/svg%3e";
+const wisegenieWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='M12%202a7%207%200%200%201%207%207c0%202.38-1.19%204.47-3%205.74V17a2%202%200%200%201-2%202H10a2%202%200%200%201-2-2v-2.26C6.19%2013.47%205%2011.38%205%209a7%207%200%200%201%207-7z'%3e%3c/path%3e%3cpath%20d='M9%2021h6'%3e%3c/path%3e%3c/svg%3e";
+const wisegenieBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='M12%202a7%207%200%200%201%207%207c0%202.38-1.19%204.47-3%205.74V17a2%202%200%200%201-2%202H10a2%202%200%200%201-2-2v-2.26C6.19%2013.47%205%2011.38%205%209a7%207%200%200%201%207-7z'%3e%3c/path%3e%3cpath%20d='M9%2021h6'%3e%3c/path%3e%3c/svg%3e";
+const rpiPicoWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3crect%20x='4'%20y='4'%20width='16'%20height='16'%20rx='2'%20ry='2'%3e%3c/rect%3e%3crect%20x='9'%20y='9'%20width='6'%20height='6'%3e%3c/rect%3e%3cline%20x1='9'%20y1='1'%20x2='9'%20y2='4'%3e%3c/line%3e%3cline%20x1='15'%20y1='1'%20x2='15'%20y2='4'%3e%3c/line%3e%3cline%20x1='9'%20y1='20'%20x2='9'%20y2='23'%3e%3c/line%3e%3cline%20x1='15'%20y1='20'%20x2='15'%20y2='23'%3e%3c/line%3e%3cline%20x1='20'%20y1='9'%20x2='23'%20y2='9'%3e%3c/line%3e%3cline%20x1='20'%20y1='14'%20x2='23'%20y2='14'%3e%3c/line%3e%3cline%20x1='1'%20y1='9'%20x2='4'%20y2='9'%3e%3c/line%3e%3cline%20x1='1'%20y1='14'%20x2='4'%20y2='14'%3e%3c/line%3e%3c/svg%3e";
+const rpiPicoBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3crect%20x='4'%20y='4'%20width='16'%20height='16'%20rx='2'%20ry='2'%3e%3c/rect%3e%3crect%20x='9'%20y='9'%20width='6'%20height='6'%3e%3c/rect%3e%3cline%20x1='9'%20y1='1'%20x2='9'%20y2='4'%3e%3c/line%3e%3cline%20x1='15'%20y1='1'%20x2='15'%20y2='4'%3e%3c/line%3e%3cline%20x1='9'%20y1='20'%20x2='9'%20y2='23'%3e%3c/line%3e%3cline%20x1='15'%20y1='20'%20x2='15'%20y2='23'%3e%3c/line%3e%3cline%20x1='20'%20y1='9'%20x2='23'%20y2='9'%3e%3c/line%3e%3cline%20x1='20'%20y1='14'%20x2='23'%20y2='14'%3e%3c/line%3e%3cline%20x1='1'%20y1='9'%20x2='4'%20y2='9'%3e%3c/line%3e%3cline%20x1='1'%20y1='14'%20x2='4'%20y2='14'%3e%3c/line%3e%3c/svg%3e";
+const openaiDebugWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3crect%20x='2'%20y='2'%20width='20'%20height='20'%20rx='2'%20ry='2'%3e%3c/rect%3e%3cpath%20d='M8%202v20'%3e%3c/path%3e%3cpath%20d='M16%202v20'%3e%3c/path%3e%3cpath%20d='M2%2012h20'%3e%3c/path%3e%3cpath%20d='M2%208h20'%3e%3c/path%3e%3cpath%20d='M2%2016h20'%3e%3c/path%3e%3c/svg%3e";
+const openaiDebugBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3crect%20x='2'%20y='2'%20width='20'%20height='20'%20rx='2'%20ry='2'%3e%3c/rect%3e%3cpath%20d='M8%202v20'%3e%3c/path%3e%3cpath%20d='M16%202v20'%3e%3c/path%3e%3cpath%20d='M2%2012h20'%3e%3c/path%3e%3cpath%20d='M2%208h20'%3e%3c/path%3e%3cpath%20d='M2%2016h20'%3e%3c/path%3e%3c/svg%3e";
+const pdfReaderWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='M14%202H6a2%202%200%200%200-2%202v16a2%202%200%200%200%202%202h12a2%202%200%200%200%202-2V8z'%3e%3c/path%3e%3cpolyline%20points='14%202%2014%208%2020%208'%3e%3c/polyline%3e%3cline%20x1='16'%20y1='13'%20x2='8'%20y2='13'%3e%3c/line%3e%3cline%20x1='16'%20y1='17'%20x2='8'%20y2='17'%3e%3c/line%3e%3cpolyline%20points='10%209%209%209%208%209'%3e%3c/polyline%3e%3c/svg%3e";
+const pdfReaderBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='M14%202H6a2%202%200%200%200-2%202v16a2%202%200%200%200%202%202h12a2%202%200%200%200%202-2V8z'%3e%3c/path%3e%3cpolyline%20points='14%202%2014%208%2020%208'%3e%3c/polyline%3e%3cline%20x1='16'%20y1='13'%20x2='8'%20y2='13'%3e%3c/line%3e%3cline%20x1='16'%20y1='17'%20x2='8'%20y2='17'%3e%3c/line%3e%3cpolyline%20points='10%209%209%209%208%209'%3e%3c/polyline%3e%3c/svg%3e";
+const sachacksBotWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3crect%20x='3'%20y='11'%20width='18'%20height='10'%20rx='2'%3e%3c/rect%3e%3ccircle%20cx='12'%20cy='5'%20r='2'%3e%3c/circle%3e%3cpath%20d='M12%207v4'%3e%3c/path%3e%3cline%20x1='8'%20y1='16'%20x2='8'%20y2='16'%3e%3c/line%3e%3cline%20x1='16'%20y1='16'%20x2='16'%20y2='16'%3e%3c/line%3e%3c/svg%3e";
+const sachacksBotBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3crect%20x='3'%20y='11'%20width='18'%20height='10'%20rx='2'%3e%3c/rect%3e%3ccircle%20cx='12'%20cy='5'%20r='2'%3e%3c/circle%3e%3cpath%20d='M12%207v4'%3e%3c/path%3e%3cline%20x1='8'%20y1='16'%20x2='8'%20y2='16'%3e%3c/line%3e%3cline%20x1='16'%20y1='16'%20x2='16'%20y2='16'%3e%3c/line%3e%3c/svg%3e";
+const posefinderWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3ccircle%20cx='12'%20cy='7'%20r='4'%3e%3c/circle%3e%3cpath%20d='M5.5%2020.5L12%2012l6.5%208.5'%3e%3c/path%3e%3cpath%20d='M12%2012v9'%3e%3c/path%3e%3c/svg%3e";
+const posefinderBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3ccircle%20cx='12'%20cy='7'%20r='4'%3e%3c/circle%3e%3cpath%20d='M5.5%2020.5L12%2012l6.5%208.5'%3e%3c/path%3e%3cpath%20d='M12%2012v9'%3e%3c/path%3e%3c/svg%3e";
+const ocrTestingWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='M4%207V4h16v3'%3e%3c/path%3e%3cpath%20d='M9%2020h6'%3e%3c/path%3e%3cpath%20d='M12%204v16'%3e%3c/path%3e%3c/svg%3e";
+const ocrTestingBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='M4%207V4h16v3'%3e%3c/path%3e%3cpath%20d='M9%2020h6'%3e%3c/path%3e%3cpath%20d='M12%204v16'%3e%3c/path%3e%3c/svg%3e";
+const portfolioWhite =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3crect%20x='2'%20y='3'%20width='20'%20height='14'%20rx='2'%20ry='2'%3e%3c/rect%3e%3cline%20x1='8'%20y1='21'%20x2='16'%20y2='21'%3e%3c/line%3e%3cline%20x1='12'%20y1='17'%20x2='12'%20y2='21'%3e%3c/line%3e%3c/svg%3e";
+const portfolioBlack =
+	"data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3crect%20x='2'%20y='3'%20width='20'%20height='14'%20rx='2'%20ry='2'%3e%3c/rect%3e%3cline%20x1='8'%20y1='21'%20x2='16'%20y2='21'%3e%3c/line%3e%3cline%20x1='12'%20y1='17'%20x2='12'%20y2='21'%3e%3c/line%3e%3c/svg%3e";
 const MY_PROJECTS = [
 	{
 		slug: 'synthiaai',
@@ -37,7 +85,7 @@ const MY_PROJECTS = [
 		shortDescription:
 			'Comprehensive home security system using IR-based motion detection and AWS cloud integration.',
 		links: [{ to: 'https://eec172finalproj.netlify.app/', label: 'Website' }],
-		logo: '',
+		logo: { dark: secureIrWhite, light: secureIrBlack },
 		name: 'SeCURE - IR-Based Security System',
 		period: {
 			from: new Date(2023, 5, 1)
@@ -128,7 +176,7 @@ const MY_PROJECTS = [
 			'The IVF and Embryo Quality Assurance System was a fascinating project that combined embedded systems with medical applications. Using C/C++, MATLAB, and Python, I developed a system for embryo quality analysis and classification. The most challenging aspect was implementing the peak detection system to analyze embryo statistics. This required careful consideration of signal processing techniques and real-time data analysis. The project taught me about the importance of precision in medical applications and how to handle sensitive data appropriately.',
 		shortDescription: 'IoT-based system for embryo quality analysis and classification.',
 		links: [],
-		logo: '',
+		logo: { dark: ivfEmbryoWhite, light: ivfEmbryoBlack },
 		name: 'IVF and Embryo Quality Assurance System',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -152,7 +200,7 @@ const MY_PROJECTS = [
 		shortDescription:
 			'Complete audio system with signal processing and audio following capabilities.',
 		links: [],
-		logo: '',
+		logo: { dark: audioFollowerWhite, light: audioFollowerBlack },
 		name: 'Audio Based Music Follower',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -236,7 +284,7 @@ const MY_PROJECTS = [
 			'My portfolio website represents my journey in web development, showcasing my skills and projects. Built with SvelteKit and TypeScript, it features a modern, responsive design with dark/light mode support. The project also includes a blog section with markdown support and a project showcase that highlights my diverse range of work.',
 		shortDescription: 'Modern portfolio website built with SvelteKit.',
 		links: [],
-		logo: '',
+		logo: { dark: portfolioWhite, light: portfolioBlack },
 		name: 'Portfolio Website',
 		period: {
 			from: new Date(2024, 1, 1)
@@ -267,7 +315,7 @@ const MY_PROJECTS = [
 			'PathBender Mobile is a mobile application developed for the PathBender survey system at UC Davis. Using Swift and iOS, I created an intuitive mobile interface for collecting survey data. The most interesting challenge was implementing offline data collection with automatic synchronization when connectivity was restored. This required careful consideration of data persistence and conflict resolution strategies.',
 		shortDescription: 'Mobile application for the PathBender survey system.',
 		links: [],
-		logo: '',
+		logo: { dark: pathbenderWhite, light: pathbenderBlack },
 		name: 'PathBender Mobile',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -282,7 +330,7 @@ const MY_PROJECTS = [
 			'WiseGenie is an AI-powered web application for intelligent assistance. Built with React, TypeScript, and Node.js, the project focuses on creating a more conversational AI interface. The most interesting aspect was making AI interactions more natural and user-friendly, which required careful consideration of user experience design and AI response generation.',
 		shortDescription: 'AI-powered web application for intelligent assistance.',
 		links: [],
-		logo: '',
+		logo: { dark: wisegenieWhite, light: wisegenieBlack },
 		name: 'WiseGenie',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -297,7 +345,7 @@ const MY_PROJECTS = [
 			'The RPI Pico Controller project was my first experience with the Raspberry Pi Pico. Using Python, I developed a controller system that integrated hardware control, sensor integration, and data processing. The project taught me about embedded systems programming and the capabilities of the Raspberry Pi Pico platform.',
 		shortDescription: 'Controller system for Raspberry Pi Pico.',
 		links: [],
-		logo: '',
+		logo: { dark: rpiPicoWhite, light: rpiPicoBlack },
 		name: 'RPI Pico Controller',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -312,7 +360,7 @@ const MY_PROJECTS = [
 			'The OpenAI Debugger is a development tool I created to improve debugging capabilities while working with the OpenAI API. Built with Python, the tool provides comprehensive API debugging, error handling, and response analysis features. The project was born from my need for better debugging tools while working with the OpenAI API.',
 		shortDescription: 'Debugging tool for OpenAI API integration.',
 		links: [],
-		logo: '',
+		logo: { dark: openaiDebugWhite, light: openaiDebugBlack },
 		name: 'OpenAI Debugger',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -327,7 +375,7 @@ const MY_PROJECTS = [
 			'The PDF Reader Pathway LLM project combines document processing with LLM capabilities. Using Python, I developed a system that processes PDFs, extracts text, and performs LLM analysis. The most challenging aspect was implementing efficient PDF processing and text extraction while maintaining accuracy.',
 		shortDescription: 'PDF reader with LLM integration for document analysis.',
 		links: [],
-		logo: '',
+		logo: { dark: pdfReaderWhite, light: pdfReaderBlack },
 		name: 'PDF Reader Pathway LLM',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -342,7 +390,7 @@ const MY_PROJECTS = [
 			'The SacHacks Discord Bot was developed for the SacHacks hackathon to help manage the event. Built with Python and Discord.py, the bot features event management, user interaction, and information dissemination capabilities. The project focused on creating efficient event management features and user interaction systems.',
 		shortDescription: 'Discord bot for SacHacks hackathon.',
 		links: [],
-		logo: '',
+		logo: { dark: sachacksBotWhite, light: sachacksBotBlack },
 		name: 'SacHacks Discord Bot',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -357,7 +405,7 @@ const MY_PROJECTS = [
 			'PoseFinder is a computer vision application for pose detection. Built with Python and OpenCV, the project focuses on real-time pose detection and analysis. The most interesting aspect was implementing efficient real-time processing while maintaining accuracy in pose detection.',
 		shortDescription: 'Computer vision application for pose detection.',
 		links: [],
-		logo: '',
+		logo: { dark: posefinderWhite, light: posefinderBlack },
 		name: 'PoseFinder',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -372,7 +420,7 @@ const MY_PROJECTS = [
 			'The OCR Testing project is a testing framework for OCR functionality. Built with Python, the project focuses on ensuring the reliability of OCR systems through comprehensive testing, performance analysis, and error detection.',
 		shortDescription: 'Testing framework for OCR functionality.',
 		links: [],
-		logo: '',
+		logo: { dark: ocrTestingWhite, light: ocrTestingBlack },
 		name: 'OCR Testing',
 		period: {
 			from: new Date(2023, 1, 1)

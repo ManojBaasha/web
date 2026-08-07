@@ -192,7 +192,7 @@ function get_global_name(options2) {
 	return `__sveltekit_${options2.version_hash}`;
 }
 function static_error_page(options2, status, message) {
-	const page = options2.templates.error({ status, message: escape_html(message) });
+	let page = options2.templates.error({ status, message: escape_html(message) });
 	return text(page, {
 		headers: { 'content-type': 'text/html; charset=utf-8' },
 		status
@@ -2321,7 +2321,7 @@ async function respond_with_error({
 				event_state,
 				state,
 				node: default_layout,
-
+				// eslint-disable-next-line @typescript-eslint/require-await
 				parent: async () => ({})
 			});
 			const server_data = await server_data_promise;
@@ -2331,7 +2331,7 @@ async function respond_with_error({
 				event_state,
 				fetched,
 				node: default_layout,
-
+				// eslint-disable-next-line @typescript-eslint/require-await
 				parent: async () => ({}),
 				resolve_opts,
 				server_data_promise,
@@ -3396,7 +3396,7 @@ const default_filter = () => false;
 const default_preload = ({ type }) => type === 'js' || type === 'css';
 const page_methods = /* @__PURE__ */ new Set(['GET', 'HEAD', 'POST']);
 const allowed_page_methods = /* @__PURE__ */ new Set(['GET', 'HEAD', 'OPTIONS']);
-const warned_on_devtools_json_request = false;
+let warned_on_devtools_json_request = false;
 const respond = propagate_context(internal_respond);
 async function internal_respond(request, options2, manifest, state) {
 	const url = new URL(request.url);

@@ -77,15 +77,15 @@ export const manifest = (() => {
 		},
 		_: {
 			client: {
-				start: '_app/immutable/entry/start.CmjosQWM.js',
-				app: '_app/immutable/entry/app.DMlMtG1z.js',
+				start: '_app/immutable/entry/start.DYyoS61Q.js',
+				app: '_app/immutable/entry/app.D2Q3f1G2.js',
 				imports: [
-					'_app/immutable/entry/start.CmjosQWM.js',
-					'_app/immutable/chunks/Bc6wCebM.js',
+					'_app/immutable/entry/start.DYyoS61Q.js',
+					'_app/immutable/chunks/AlmPwU5B.js',
 					'_app/immutable/chunks/Bit1RA6o.js',
 					'_app/immutable/chunks/BRf0lue5.js',
-					'_app/immutable/chunks/MbKfcN8g.js',
-					'_app/immutable/entry/app.DMlMtG1z.js',
+					'_app/immutable/chunks/6NMT5Jx8.js',
+					'_app/immutable/entry/app.D2Q3f1G2.js',
 					'_app/immutable/chunks/Bit1RA6o.js',
 					'_app/immutable/chunks/C5IiiZmU.js'
 				],

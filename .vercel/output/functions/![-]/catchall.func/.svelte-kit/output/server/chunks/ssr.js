@@ -57,10 +57,6 @@ function escape(value, is_attr = false) {
 	}
 	return escaped + str.substring(last);
 }
-function escape_attribute_value(value) {
-	const should_escape = typeof value === 'string' || (value && typeof value === 'object');
-	return should_escape ? escape(value, true) : value;
-}
 function each(items, fn) {
 	items = ensure_array_like(items);
 	let str = '';
@@ -125,23 +121,12 @@ function add_attribute(name, value, boolean) {
 	const assignment = `="${escape(value, true)}"`;
 	return ` ${name}${assignment}`;
 }
-function style_object_to_string(style_object) {
-	return Object.keys(style_object)
-		.filter((key) => style_object[key] != null && style_object[key] !== '')
-		.map((key) => `${key}: ${escape_attribute_value(style_object[key])};`)
-		.join(' ');
-}
-function add_styles(style_object) {
-	const styles = style_object_to_string(style_object);
-	return styles ? ` style="${styles}"` : '';
-}
 export {
 	add_attribute as a,
 	each as b,
 	create_ssr_component as c,
-	add_styles as d,
+	createEventDispatcher as d,
 	escape as e,
-	createEventDispatcher as f,
 	getContext as g,
 	missing_component as m,
 	setContext as s,

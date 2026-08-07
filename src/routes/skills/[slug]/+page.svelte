@@ -14,6 +14,7 @@
 	import Chip from '$lib/components/Chip/Chip.svelte';
 	import Banner from '$lib/components/Banner/Banner.svelte';
 	import UIcon from '$lib/components/Icon/UIcon.svelte';
+	import { theme } from '$lib/stores/theme';
 
 	type Related = {
 		display: string;
@@ -27,7 +28,7 @@
 
 	const { title } = SKILLS;
 
-	const getRelatedProjects = (): Array<Related> => {
+	const getRelatedProjects = (isDark: boolean): Array<Related> => {
 		const out: Array<Related> = [];
 
 		const skill = data.skill;
@@ -39,7 +40,7 @@
 		MY_PROJECTS.forEach((item) => {
 			if (item.skills.some((tech) => tech.slug === skill.slug)) {
 				out.push({
-					img: getAssetURL(item.logo),
+					img: getAssetURL(item.logo, isDark),
 					display: `${item.name} (${item.type})`,
 					name: item.name,
 					type: 'projects',
@@ -50,7 +51,7 @@
 		MY_EXPERIENCES.forEach((item) => {
 			if (item.skills.some((tech) => tech.slug === skill.slug)) {
 				out.push({
-					img: getAssetURL(item.logo),
+					img: getAssetURL(item.logo, isDark),
 					display: `${item.name} @ ${item.company}`,
 					name: item.name,
 					type: 'experience',
@@ -64,7 +65,7 @@
 
 	$: computedTitle = data.skill ? `${data.skill.name} - ${title}` : title;
 
-	$: related = data.skill ? getRelatedProjects() : [];
+	$: related = data.skill ? getRelatedProjects($theme) : [];
 </script>
 
 <TabTitle title={computedTitle} />
@@ -77,7 +78,7 @@
 		</div>
 	{:else}
 		<div class="flex flex-col items-center overflow-x-hidden">
-			<Banner img={getAssetURL(data.skill.logo)}>
+			<Banner img={getAssetURL(data.skill.logo, $theme)}>
 				<MainTitle>{data.skill.name}</MainTitle>
 			</Banner>
 			<div class="pt-3 pb-1 overflow-x-hidden w-full">

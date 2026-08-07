@@ -62,9 +62,10 @@ const Assets = {
 };
 let currentTheme;
 theme.subscribe((v) => (currentTheme = v));
-const getAssetURL = (asset) => {
-	if (!asset) return getAssetURL(Assets.Unknown);
-	return typeof asset === 'string' ? asset : currentTheme ? asset.dark : asset.light;
+const getAssetURL = (asset, themeOverride) => {
+	const isDark = themeOverride !== void 0 ? themeOverride : currentTheme;
+	if (!asset) return getAssetURL(Assets.Unknown, isDark);
+	return typeof asset === 'string' ? asset : isDark ? asset.dark : asset.light;
 };
 const s = (skill) => skill;
 const SKILLS = {

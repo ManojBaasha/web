@@ -33,7 +33,7 @@ function d(e) {
 		},
 		l(s) {
 			t = U(s, (e[0] ? 'a' : 'button').toUpperCase(), { href: !0, class: !0 });
-			const o = j(t);
+			var o = j(t);
 			(i && i.l(o), o.forEach(h), this.h());
 		},
 		h() {

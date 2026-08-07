@@ -12,6 +12,7 @@
 	import Banner from '$lib/components/Banner/Banner.svelte';
 	import UIcon from '$lib/components/Icon/UIcon.svelte';
 	import CardDivider from '$lib/components/Card/CardDivider.svelte';
+	import { theme } from '$lib/stores/theme';
 
 	export let data: { project?: Project };
 
@@ -32,7 +33,7 @@
 		</div>
 	{:else}
 		<div class="flex flex-col items-center overflow-x-hidden">
-			<Banner img={getAssetURL(data.project.logo)}>
+			<Banner img={getAssetURL(data.project.logo, $theme)}>
 				<div class="col-center p-y-20">
 					<div class="text-0.9em">
 						<MainTitle>{data.project.name}</MainTitle>
@@ -58,7 +59,7 @@
 								href={`${base}/skills/${item.slug}`}
 							>
 								<CardLogo
-									src={getAssetURL(item.logo)}
+									src={getAssetURL(item.logo, $theme)}
 									alt={item.name}
 									radius={'0px'}
 									size={15}

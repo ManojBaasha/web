@@ -1,7 +1,7 @@
-const D = Object.defineProperty;
-const F = (t, e, n) =>
+var D = Object.defineProperty;
+var F = (t, e, n) =>
 	e in t ? D(t, e, { enumerable: !0, configurable: !0, writable: !0, value: n }) : (t[e] = n);
-const C = (t, e, n) => F(t, typeof e != 'symbol' ? e + '' : e, n);
+var C = (t, e, n) => F(t, typeof e != 'symbol' ? e + '' : e, n);
 import {
 	n as x,
 	T as L,
@@ -26,7 +26,7 @@ import {
 	a5 as et
 } from './Bit1RA6o.js';
 const V = typeof window < 'u';
-const nt = V ? () => window.performance.now() : () => Date.now(),
+let nt = V ? () => window.performance.now() : () => Date.now(),
 	R = V ? (t) => requestAnimationFrame(t) : x;
 const p = new Set();
 function k(t) {

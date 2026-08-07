@@ -188,7 +188,8 @@ let currentTheme: boolean;
 
 theme.subscribe((v) => (currentTheme = v));
 
-export const getAssetURL = (asset: Asset): string => {
-	if (!asset) return getAssetURL(Assets.Unknown);
-	return typeof asset === 'string' ? asset : currentTheme ? asset.dark : asset.light;
+export const getAssetURL = (asset: Asset, themeOverride?: boolean): string => {
+	const isDark = themeOverride !== undefined ? themeOverride : currentTheme;
+	if (!asset) return getAssetURL(Assets.Unknown, isDark);
+	return typeof asset === 'string' ? asset : isDark ? asset.dark : asset.light;
 };

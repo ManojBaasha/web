@@ -13,6 +13,7 @@
 	import UIcon from '$lib/components/Icon/UIcon.svelte';
 	import CardDivider from '$lib/components/Card/CardDivider.svelte';
 	import { getTimeDiff } from '$lib/utils';
+	import { theme } from '$lib/stores/theme';
 
 	export let data: { experience?: Experience };
 
@@ -31,7 +32,7 @@
 		</div>
 	{:else}
 		<div class="flex flex-col items-center overflow-x-hidden">
-			<Banner img={getAssetURL(data.experience.logo)}>
+			<Banner img={getAssetURL(data.experience.logo, $theme)}>
 				<div class="col-center p-y-20">
 					<div class="text-0.9em">
 						<MainTitle>{data.experience.name}</MainTitle>
@@ -62,7 +63,7 @@
 								href={`${base}/skills/${item.slug}`}
 							>
 								<CardLogo
-									src={getAssetURL(item.logo)}
+									src={getAssetURL(item.logo, $theme)}
 									alt={item.name}
 									radius={'0px'}
 									size={15}

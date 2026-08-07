@@ -11,6 +11,30 @@ import skull from './assets/skull.png';
 import chatasap from './assets/chatasap.png';
 import khao from './assets/khao.png';
 import autonomous from './assets/about/workintech.jpeg';
+import secureIrWhite from './assets/generated/secure-ir-white.svg';
+import secureIrBlack from './assets/generated/secure-ir-black.svg';
+import ivfEmbryoWhite from './assets/generated/ivf-embryo-white.svg';
+import ivfEmbryoBlack from './assets/generated/ivf-embryo-black.svg';
+import audioFollowerWhite from './assets/generated/audio-follower-white.svg';
+import audioFollowerBlack from './assets/generated/audio-follower-black.svg';
+import pathbenderWhite from './assets/generated/pathbender-white.svg';
+import pathbenderBlack from './assets/generated/pathbender-black.svg';
+import wisegenieWhite from './assets/generated/wisegenie-white.svg';
+import wisegenieBlack from './assets/generated/wisegenie-black.svg';
+import rpiPicoWhite from './assets/generated/rpi-pico-white.svg';
+import rpiPicoBlack from './assets/generated/rpi-pico-black.svg';
+import openaiDebugWhite from './assets/generated/openai-debug-white.svg';
+import openaiDebugBlack from './assets/generated/openai-debug-black.svg';
+import pdfReaderWhite from './assets/generated/pdf-reader-white.svg';
+import pdfReaderBlack from './assets/generated/pdf-reader-black.svg';
+import sachacksBotWhite from './assets/generated/sachacks-bot-white.svg';
+import sachacksBotBlack from './assets/generated/sachacks-bot-black.svg';
+import posefinderWhite from './assets/generated/posefinder-white.svg';
+import posefinderBlack from './assets/generated/posefinder-black.svg';
+import ocrTestingWhite from './assets/generated/ocr-testing-white.svg';
+import ocrTestingBlack from './assets/generated/ocr-testing-black.svg';
+import portfolioWhite from './assets/generated/portfolio-white.svg';
+import portfolioBlack from './assets/generated/portfolio-black.svg';
 
 const MY_PROJECTS: Array<Project> = [
 	{
@@ -41,7 +65,7 @@ const MY_PROJECTS: Array<Project> = [
 		shortDescription:
 			'Comprehensive home security system using IR-based motion detection and AWS cloud integration.',
 		links: [{ to: 'https://eec172finalproj.netlify.app/', label: 'Website' }],
-		logo: '',
+		logo: { dark: secureIrWhite, light: secureIrBlack },
 		name: 'SeCURE - IR-Based Security System',
 		period: {
 			from: new Date(2023, 5, 1)
@@ -132,7 +156,7 @@ const MY_PROJECTS: Array<Project> = [
 			'The IVF and Embryo Quality Assurance System was a fascinating project that combined embedded systems with medical applications. Using C/C++, MATLAB, and Python, I developed a system for embryo quality analysis and classification. The most challenging aspect was implementing the peak detection system to analyze embryo statistics. This required careful consideration of signal processing techniques and real-time data analysis. The project taught me about the importance of precision in medical applications and how to handle sensitive data appropriately.',
 		shortDescription: 'IoT-based system for embryo quality analysis and classification.',
 		links: [],
-		logo: '',
+		logo: { dark: ivfEmbryoWhite, light: ivfEmbryoBlack },
 		name: 'IVF and Embryo Quality Assurance System',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -156,7 +180,7 @@ const MY_PROJECTS: Array<Project> = [
 		shortDescription:
 			'Complete audio system with signal processing and audio following capabilities.',
 		links: [],
-		logo: '',
+		logo: { dark: audioFollowerWhite, light: audioFollowerBlack },
 		name: 'Audio Based Music Follower',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -240,7 +264,7 @@ const MY_PROJECTS: Array<Project> = [
 			'My portfolio website represents my journey in web development, showcasing my skills and projects. Built with SvelteKit and TypeScript, it features a modern, responsive design with dark/light mode support. The project also includes a blog section with markdown support and a project showcase that highlights my diverse range of work.',
 		shortDescription: 'Modern portfolio website built with SvelteKit.',
 		links: [],
-		logo: '',
+		logo: { dark: portfolioWhite, light: portfolioBlack },
 		name: 'Portfolio Website',
 		period: {
 			from: new Date(2024, 1, 1)
@@ -271,7 +295,7 @@ const MY_PROJECTS: Array<Project> = [
 			'PathBender Mobile is a mobile application developed for the PathBender survey system at UC Davis. Using Swift and iOS, I created an intuitive mobile interface for collecting survey data. The most interesting challenge was implementing offline data collection with automatic synchronization when connectivity was restored. This required careful consideration of data persistence and conflict resolution strategies.',
 		shortDescription: 'Mobile application for the PathBender survey system.',
 		links: [],
-		logo: '',
+		logo: { dark: pathbenderWhite, light: pathbenderBlack },
 		name: 'PathBender Mobile',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -286,7 +310,7 @@ const MY_PROJECTS: Array<Project> = [
 			'WiseGenie is an AI-powered web application for intelligent assistance. Built with React, TypeScript, and Node.js, the project focuses on creating a more conversational AI interface. The most interesting aspect was making AI interactions more natural and user-friendly, which required careful consideration of user experience design and AI response generation.',
 		shortDescription: 'AI-powered web application for intelligent assistance.',
 		links: [],
-		logo: '',
+		logo: { dark: wisegenieWhite, light: wisegenieBlack },
 		name: 'WiseGenie',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -301,7 +325,7 @@ const MY_PROJECTS: Array<Project> = [
 			'The RPI Pico Controller project was my first experience with the Raspberry Pi Pico. Using Python, I developed a controller system that integrated hardware control, sensor integration, and data processing. The project taught me about embedded systems programming and the capabilities of the Raspberry Pi Pico platform.',
 		shortDescription: 'Controller system for Raspberry Pi Pico.',
 		links: [],
-		logo: '',
+		logo: { dark: rpiPicoWhite, light: rpiPicoBlack },
 		name: 'RPI Pico Controller',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -316,7 +340,7 @@ const MY_PROJECTS: Array<Project> = [
 			'The OpenAI Debugger is a development tool I created to improve debugging capabilities while working with the OpenAI API. Built with Python, the tool provides comprehensive API debugging, error handling, and response analysis features. The project was born from my need for better debugging tools while working with the OpenAI API.',
 		shortDescription: 'Debugging tool for OpenAI API integration.',
 		links: [],
-		logo: '',
+		logo: { dark: openaiDebugWhite, light: openaiDebugBlack },
 		name: 'OpenAI Debugger',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -331,7 +355,7 @@ const MY_PROJECTS: Array<Project> = [
 			'The PDF Reader Pathway LLM project combines document processing with LLM capabilities. Using Python, I developed a system that processes PDFs, extracts text, and performs LLM analysis. The most challenging aspect was implementing efficient PDF processing and text extraction while maintaining accuracy.',
 		shortDescription: 'PDF reader with LLM integration for document analysis.',
 		links: [],
-		logo: '',
+		logo: { dark: pdfReaderWhite, light: pdfReaderBlack },
 		name: 'PDF Reader Pathway LLM',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -346,7 +370,7 @@ const MY_PROJECTS: Array<Project> = [
 			'The SacHacks Discord Bot was developed for the SacHacks hackathon to help manage the event. Built with Python and Discord.py, the bot features event management, user interaction, and information dissemination capabilities. The project focused on creating efficient event management features and user interaction systems.',
 		shortDescription: 'Discord bot for SacHacks hackathon.',
 		links: [],
-		logo: '',
+		logo: { dark: sachacksBotWhite, light: sachacksBotBlack },
 		name: 'SacHacks Discord Bot',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -361,7 +385,7 @@ const MY_PROJECTS: Array<Project> = [
 			'PoseFinder is a computer vision application for pose detection. Built with Python and OpenCV, the project focuses on real-time pose detection and analysis. The most interesting aspect was implementing efficient real-time processing while maintaining accuracy in pose detection.',
 		shortDescription: 'Computer vision application for pose detection.',
 		links: [],
-		logo: '',
+		logo: { dark: posefinderWhite, light: posefinderBlack },
 		name: 'PoseFinder',
 		period: {
 			from: new Date(2023, 1, 1)
@@ -376,7 +400,7 @@ const MY_PROJECTS: Array<Project> = [
 			'The OCR Testing project is a testing framework for OCR functionality. Built with Python, the project focuses on ensuring the reliability of OCR systems through comprehensive testing, performance analysis, and error detection.',
 		shortDescription: 'Testing framework for OCR functionality.',
 		links: [],
-		logo: '',
+		logo: { dark: ocrTestingWhite, light: ocrTestingBlack },
 		name: 'OCR Testing',
 		period: {
 			from: new Date(2023, 1, 1)

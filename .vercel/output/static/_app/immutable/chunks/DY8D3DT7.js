@@ -23,7 +23,7 @@ function M(n) {
 		},
 		l(t) {
 			e = g(t, 'H1', { class: !0, style: !0 });
-			const l = p(e);
+			var l = p(e);
 			(s && s.l(l), l.forEach(c), this.h());
 		},
 		h() {

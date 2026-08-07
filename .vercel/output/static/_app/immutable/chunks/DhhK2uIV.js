@@ -20,7 +20,7 @@ function q(l) {
 		},
 		l(a) {
 			e = o(a, 'DIV', { class: !0, style: !0 });
-			const i = z(e);
+			var i = z(e);
 			((s = o(i, 'IMG', { class: !0, src: !0, alt: !0, style: !0 })), i.forEach(d), this.h());
 		},
 		h() {
